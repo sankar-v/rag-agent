@@ -1,0 +1,9 @@
+langchain 
+langchain-openai 
+langchain-community 
+langgraph 
+chromadb 
+openai
+unstructured
+langchain-text-splitters
+python-dotenv
